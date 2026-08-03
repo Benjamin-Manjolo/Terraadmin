@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-colors duration-200 inline-flex items-center gap-2;
+  }
+  .btn-primary {
+    @apply btn bg-primary-600 text-white hover:bg-primary-700 focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+  }
+  .btn-secondary {
+    @apply btn bg-gray-200 text-gray-700 hover:bg-gray-300 focus:ring-2 focus:ring-gray-400 focus:ring-offset-2;
+  }
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-2 focus:ring-red-500 focus:ring-offset-2;
+  }
+  .btn-sm {
+    @apply px-3 py-1.5 text-sm;
+  }
+  .input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-200 p-6;
+  }
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-green {
+    @apply badge bg-green-100 text-green-800;
+  }
+  .badge-yellow {
+    @apply badge bg-yellow-100 text-yellow-800;
+  }
+  .badge-red {
+    @apply badge bg-red-100 text-red-800;
+  }
+  .badge-gray {
+    @apply badge bg-gray-100 text-gray-800;
+  }
+  .badge-blue {
+    @apply badge bg-blue-100 text-blue-800;
+  }
+}
+
+/* Markdown preview styles */
+.markdown-preview h1 { @apply text-2xl font-bold mt-6 mb-4; }
+.markdown-preview h2 { @apply text-xl font-bold mt-5 mb-3; }
+.markdown-preview h3 { @apply text-lg font-semibold mt-4 mb-2; }
+.markdown-preview p { @apply mb-4 leading-relaxed; }
+.markdown-preview ul { @apply list-disc pl-6 mb-4; }
+.markdown-preview ol { @apply list-decimal pl-6 mb-4; }
+.markdown-preview li { @apply mb-1; }
+.markdown-preview blockquote { @apply border-l-4 border-primary-500 pl-4 italic my-4 text-gray-600; }
+.markdown-preview code { @apply bg-gray-100 px-1.5 py-0.5 rounded text-sm font-mono; }
+.markdown-preview pre { @apply bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4; }
+.markdown-preview pre code { @apply bg-transparent p-0 text-inherit; }
+.markdown-preview table { @apply w-full border-collapse mb-4; }
+.markdown-preview th { @apply border border-gray-300 px-4 py-2 bg-gray-50 font-semibold text-left; }
+.markdown-preview td { @apply border border-gray-300 px-4 py-2; }
+.markdown-preview a { @apply text-primary-600 hover:underline; }
+.markdown-preview img { @apply max-w-full rounded-lg my-4; }
+.markdown-preview hr { @apply my-6 border-gray-300; }
